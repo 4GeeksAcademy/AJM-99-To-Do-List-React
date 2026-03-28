@@ -29,12 +29,17 @@ const Home = () => {
 					<input type="text" className="my-2 w-100 inputToDo" placeholder="What needs to be done?" value={newToDo}
 						onChange={(e) => setNewToDo(e.target.value)} onKeyDown={addNewToDo}></input>
 					<ul className="flex-column p-2 w-100 justify-content-center d-flex">
-						{toDos.map((toDo) => (
+						{(toDos.length > 0) ? (toDos.map((toDo) => (
 						<li key={toDo.id} className="w-100 d-flex justify-content-between toDosDiv p-2">
 								<span>{toDo.newToDo}</span>
 								<button className="deleteBtn" onClick={() => deleteToDo(toDo.id)}>X</button>
 						</li>
-						))}
+						))) : (
+							<li className="w-100 d-flex justify-content-between sinToDos p-2">
+								<span> No hay tareas en tu lista, añade alguna nueva</span>
+							</li>
+						)}
+
 					</ul>
 				</div>
 			</div>

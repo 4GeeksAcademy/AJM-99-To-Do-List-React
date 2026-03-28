@@ -71,3 +71,10 @@ ul{
   opacity: 1;
   background-color: rgb(235, 235, 235);
 }
+
+.sinToDos{
+    border-bottom:none;
+    background-color: white;
+    color: rgb(175, 173, 173);
+    font-size: 40;
+}
